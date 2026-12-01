@@ -6,6 +6,12 @@ Worked system design problems with a data-engineering lens: requirements, sizing
 |---|---------|-------------|
 | 1 | [Premium-aware search personalization](premium-search-personalization/README.md) | Search ranking, feature store, streaming vs batch features, serving-store choice |
 
+## Guides
+
+| Guide | What it covers |
+|-------|----------------|
+| [Choosing a data store](data-store-selection/README.md) | Decision method, when Postgres is enough, access patterns, store comparisons and worked scenarios |
+
 ## Structure of each problem
 
 ```
