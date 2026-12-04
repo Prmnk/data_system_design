@@ -1,0 +1,13 @@
+{
+  "type": "record",
+  "name": "RideRequest",
+  "namespace": "geo.signals.input",
+  "doc": "A rider requested a ride. Retries reuse request_id. Topic: ride-requests. Key: rider_id.",
+  "fields": [
+    { "name": "request_id", "type": "string" },
+    { "name": "rider_id",   "type": "string" },
+    { "name": "pickup_lat", "type": "double" },
+    { "name": "pickup_lng", "type": "double" },
+    { "name": "event_time", "type": { "type": "long", "logicalType": "timestamp-millis" } }
+  ]
+}

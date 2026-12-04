@@ -1,0 +1,13 @@
+{
+  "type": "record",
+  "name": "FareQuote",
+  "namespace": "geo.signals.input",
+  "doc": "A rider requested a fare estimate (demand intent). Topic: fare-quotes. Key: rider_id.",
+  "fields": [
+    { "name": "quote_id",   "type": "string" },
+    { "name": "rider_id",   "type": "string" },
+    { "name": "pickup_lat", "type": "double" },
+    { "name": "pickup_lng", "type": "double" },
+    { "name": "event_time", "type": { "type": "long", "logicalType": "timestamp-millis" } }
+  ]
+}

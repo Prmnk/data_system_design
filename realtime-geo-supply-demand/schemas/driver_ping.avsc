@@ -1,0 +1,13 @@
+{
+  "type": "record",
+  "name": "DriverPing",
+  "namespace": "geo.signals.input",
+  "doc": "Location ping or status change from an online driver app. Topics: driver-pings, driver-status. Key: driver_id.",
+  "fields": [
+    { "name": "driver_id",   "type": "string" },
+    { "name": "lat",         "type": "double" },
+    { "name": "lng",         "type": "double" },
+    { "name": "status",      "type": { "type": "enum", "name": "DriverStatus", "symbols": ["AVAILABLE", "ON_TRIP", "OFFLINE"] } },
+    { "name": "device_time", "type": { "type": "long", "logicalType": "timestamp-millis" }, "doc": "Event time on the device" }
+  ]
+}

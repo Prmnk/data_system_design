@@ -1,0 +1,25 @@
+[
+  {
+    "type": "record",
+    "name": "CellSupply",
+    "namespace": "geo.signals.output",
+    "doc": "Latest supply per H3 cell. Topic: cell-supply (compacted). Key: cell. window_end acts as a version; consumers keep the newest.",
+    "fields": [
+      { "name": "cell",              "type": "string", "doc": "H3 index, resolution 8" },
+      { "name": "window_end",        "type": { "type": "long", "logicalType": "timestamp-millis" } },
+      { "name": "available_drivers", "type": "long" }
+    ]
+  },
+  {
+    "type": "record",
+    "name": "CellDemand",
+    "namespace": "geo.signals.output",
+    "doc": "Latest demand per H3 cell. Topic: cell-demand (compacted). Key: cell.",
+    "fields": [
+      { "name": "cell",           "type": "string" },
+      { "name": "window_end",     "type": { "type": "long", "logicalType": "timestamp-millis" } },
+      { "name": "quoting_riders", "type": "long" },
+      { "name": "ride_requests",  "type": "long" }
+    ]
+  }
+]
